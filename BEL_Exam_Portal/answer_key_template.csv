@@ -1,0 +1,126 @@
+﻿Section,Question_No,Correct_Option,Correct_Answer,Source_PDF_Page
+General Aptitude,1,4,Agroforestry,4
+General Aptitude,2,1,Kendriya Hindi Sansthan (KHS),4
+General Aptitude,3,3,Sri Gupta,5
+General Aptitude,4,3,Repo Rate,5
+General Aptitude,5,1,Fructose,5
+General Aptitude,6,4,Flat or gently sloping elevated area,6
+General Aptitude,7,2,Arya Samaj,6
+General Aptitude,8,1,Rani Rampal,6
+General Aptitude,9,2,environmental balance,7
+General Aptitude,10,4,Heterotrophic nutrition,7
+General Aptitude,11,2,Police,7
+General Aptitude,12,1,Article 11,8
+Reasoning,1,2,MKL,8
+Reasoning,2,1,350,8
+Reasoning,3,2,5,9
+Reasoning,4,4,Nisha,9
+Reasoning,5,4,IM,9
+Reasoning,6,2,,10
+Reasoning,7,1,96,10
+Reasoning,8,2,26,10
+Reasoning,9,1,Arthrology,11
+Reasoning,10,3,3 and 4,11
+Reasoning,11,1,Only conclusion I follows,11
+Reasoning,12,4,27,12
+Reasoning,13,2,62,12
+Electronics Engineering,1,4,the number of poles,12
+Electronics Engineering,2,4,The Fermi level in intrinsic semiconductors lies between conduction band and,13
+Electronics Engineering,3,4,Lower power consumption,13
+Electronics Engineering,4,4,Its constant power spectral density,13
+Electronics Engineering,5,2,Decrease the bit error rate,14
+Electronics Engineering,6,2,Short-circuit forward current transfer ratio,14
+Electronics Engineering,7,3,To reduce the steady state error.,14
+Electronics Engineering,8,4,Modulation scheme,15
+Electronics Engineering,9,1,A series of sine and cosine terms,15
+Electronics Engineering,10,3,,15
+Electronics Engineering,11,1,All the coefficients of its characteristic polynomial should be positive.,16
+Electronics Engineering,12,4,F5A,16
+Electronics Engineering,13,2,,16
+Electronics Engineering,14,4,21.97 Ω,17
+Electronics Engineering,15,3,Transient response,17
+Electronics Engineering,16,3,To compensate for propagation delay differences.,17
+Electronics Engineering,17,1,250/3 W,18
+Electronics Engineering,18,2,It reduces inter-symbol interference.,18
+Electronics Engineering,19,1,,19
+Electronics Engineering,20,4,sinc function,19
+Electronics Engineering,21,1,4,19
+Electronics Engineering,22,1,P = Z - N,20
+Electronics Engineering,23,3,Only I,20
+Electronics Engineering,24,4,44 dBW,20
+Electronics Engineering,25,1,You can only group adjacent 1s in powers of two,21
+Electronics Engineering,26,3,8,21
+Electronics Engineering,27,3,Increase in voltage gain,21
+Electronics Engineering,28,3,1.33 μs,22
+Electronics Engineering,29,2,Channel Bandwidth is directly proportional to channel capacity.,22
+Electronics Engineering,30,1,Between 0 and 1,22
+Electronics Engineering,31,4,Inversely proportional to Q-factor,23
+Electronics Engineering,32,2,Only II,23
+Electronics Engineering,33,1,001110101001,23
+Electronics Engineering,34,2,It remains constant,24
+Electronics Engineering,35,1,Voltage divider bias,24
+Electronics Engineering,36,2,A voltage source,24
+Electronics Engineering,37,1,(A,25
+Electronics Engineering,38,2,The amplitude of the output signal is constant.,25
+Electronics Engineering,39,4,Complex conjugate of the source impedance,25
+Electronics Engineering,40,4,It decreases the quantization noise,26
+Electronics Engineering,41,1,It indicates the unity gain frequency,26
+Electronics Engineering,42,4,Constant,26
+Electronics Engineering,43,1,"4 bits for message, 3 bits for error correction",27
+Electronics Engineering,44,2,1.71 s,27
+Electronics Engineering,45,2,0 < k < 21,27
+Electronics Engineering,46,1,8,28
+Electronics Engineering,47,3,The slew rate of the operational amplifier,28
+Electronics Engineering,48,1,The rate of energy transfer per unit area,28
+Electronics Engineering,49,3,Gated D Latch,29
+Electronics Engineering,50,3,360 degrees,29
+Electronics Engineering,51,3,Transconductance (g,29
+Electronics Engineering,52,2,Charge enclosed divided by ε₀,30
+Electronics Engineering,53,4,Applied voltage.,30
+Electronics Engineering,54,2,Purely resistive,30
+Electronics Engineering,55,3,The product of the loop gain and the feedback factor must be one.,31
+Electronics Engineering,56,1,The resistance is equal to the product of the two delta resistances connected to the,31
+Electronics Engineering,57,4,Fabricating the nMOS transistors,31
+Electronics Engineering,58,4,The output of the system for that input,32
+Electronics Engineering,59,3,It degrades signal quality,32
+Electronics Engineering,60,3,2/3,32
+Electronics Engineering,61,2,It provides negative feedback to stabilize the bias point,33
+Electronics Engineering,62,2,10 W,33
+Electronics Engineering,63,4,1/6,33
+Electronics Engineering,64,4,"Sum: 1000, Carry: 1",34
+Electronics Engineering,65,2,26.6 μW m,34
+Electronics Engineering,66,4,Lithography,34
+Electronics Engineering,67,3,CMOS,35
+Electronics Engineering,68,2,To facilitate easier and more selective filtering,35
+Electronics Engineering,69,4,Multipath propagation,35
+Electronics Engineering,70,3,The syndrome vector will point to the position of the error.,36
+Electronics Engineering,71,2,m = Am/ Ac,36
+Electronics Engineering,72,1,It blocks all positive parts of the input signal.,36
+Electronics Engineering,73,4,The MOSFET is in the cutoff mode and no current flows between the drain and the,37
+Electronics Engineering,74,1,It decreases the high-frequency gain.,37
+Electronics Engineering,75,1,forward; reverse,37
+Electronics Engineering,76,3,The ratio of the number of photons emitted into free space per second to the number,38
+Electronics Engineering,77,1,1110,38
+Electronics Engineering,78,3,0011,38
+Electronics Engineering,79,2,The bandwidth is twice the highest frequency of the message signal.,39
+Electronics Engineering,80,3,To initiate the timing interval,39
+Electronics Engineering,81,3,Low-pass filtering,39
+Electronics Engineering,82,2,H = log,40
+Electronics Engineering,83,1,one variation in the broader dimension and none in the narrower dimension,40
+Electronics Engineering,84,3,Twice the highest frequency of the modulating signal.,40
+Electronics Engineering,85,3,The ratio of the feedback resistor to the input resistor,41
+Electronics Engineering,86,1,The sampling frequency is too low,41
+Electronics Engineering,87,2,The input resistance of the gate,41
+Electronics Engineering,88,2,Ensuring that the signal path is free from obstacles.,42
+Electronics Engineering,89,2,The normal component of the Electric displacement field (D),42
+Electronics Engineering,90,4,Convert frequency domain signal to time domain,42
+Electronics Engineering,91,2,Total nodes - 1,43
+Electronics Engineering,92,3,,43
+Electronics Engineering,93,3,4,43
+Electronics Engineering,94,2,By counting the number of phase crossings,44
+Electronics Engineering,95,1,,44
+Electronics Engineering,96,1,The output of the preceding flip-flop,44
+Electronics Engineering,97,3,400 mA,45
+Electronics Engineering,98,1,Operate in the reverse breakdown region.,45
+Electronics Engineering,99,3,The electromotive force around a closed loop is equal to the time rate of change of,45
+Electronics Engineering,100,2,1.1 s,48
