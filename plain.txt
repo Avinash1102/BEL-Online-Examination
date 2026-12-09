@@ -1,0 +1,11 @@
+BEL_Online_Examination/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   └── logo.png
+│
+└── questions/
+    └── questions.json
